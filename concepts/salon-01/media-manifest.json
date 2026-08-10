@@ -1,0 +1,93 @@
+{
+  "concept": "SALON 01 - Beauty Concept by AiProhar",
+  "generatedOn": "2026-08-10",
+  "origin": "original-ai-generated",
+  "preferredFormat": "avif",
+  "fallbackFormat": "webp",
+  "assets": [
+    {
+      "name": "hero",
+      "role": "hero",
+      "width": 1440,
+      "height": 960,
+      "alt": "Светлый интерьер концептуального салона SALON 01"
+    },
+    {
+      "name": "treatment",
+      "role": "featured-treatment",
+      "width": 624,
+      "height": 624,
+      "alt": "Демонстрационная сцена ухода за кожей лица"
+    },
+    {
+      "name": "master-01",
+      "role": "fictional-specialist",
+      "width": 520,
+      "height": 780,
+      "alt": "Демонстрационный портрет специалиста концептуального салона"
+    },
+    {
+      "name": "master-02",
+      "role": "fictional-specialist",
+      "width": 520,
+      "height": 780,
+      "alt": "Демонстрационный портрет специалиста концептуального салона"
+    },
+    {
+      "name": "master-03",
+      "role": "fictional-specialist",
+      "width": 520,
+      "height": 780,
+      "alt": "Демонстрационный портрет специалиста концептуального салона"
+    },
+    {
+      "name": "gallery-01",
+      "role": "gallery-treatment",
+      "width": 624,
+      "height": 624,
+      "alt": "Демонстрационная сцена маникюра в нейтральной палитре"
+    },
+    {
+      "name": "gallery-02",
+      "role": "gallery-treatment",
+      "width": 624,
+      "height": 624,
+      "alt": "Демонстрационная сцена укладки волос"
+    },
+    {
+      "name": "gallery-03",
+      "role": "gallery-treatment",
+      "width": 624,
+      "height": 624,
+      "alt": "Демонстрационная сцена нанесения макияжа"
+    },
+    {
+      "name": "gallery-04",
+      "role": "gallery-interior",
+      "width": 612,
+      "height": 612,
+      "alt": "Каменная раковина и зеркало в интерьере SALON 01"
+    },
+    {
+      "name": "gallery-05",
+      "role": "gallery-interior",
+      "width": 612,
+      "height": 612,
+      "alt": "Светлый кабинет концептуального салона"
+    },
+    {
+      "name": "gallery-06",
+      "role": "gallery-interior",
+      "width": 612,
+      "height": 612,
+      "alt": "Янтарные флаконы и фактурные материалы салона"
+    },
+    {
+      "name": "og-salon-01",
+      "role": "social-preview",
+      "width": 1200,
+      "height": 630,
+      "alt": ""
+    }
+  ]
+}
