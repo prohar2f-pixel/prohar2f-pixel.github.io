@@ -2,7 +2,8 @@ $ErrorActionPreference = 'Stop'
 $repoRoot = Split-Path -Parent $PSScriptRoot
 $required = @(
   'index.html', 'aeo/index.html', 'offer.html', 'privacy.html',
-  'confidentiality.html', 'robots.txt', 'sitemap.xml', 'CNAME'
+  'confidentiality.html', 'robots.txt', 'sitemap.xml', 'CNAME',
+  'concepts/salon-01/index.html', 'cases/website-redesign/index.html'
 )
 $missing = [System.Collections.Generic.List[string]]::new()
 
