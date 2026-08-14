@@ -1,14 +1,26 @@
 User-agent: *
 Allow: /
 
-# AI-боты (ChatGPT, Perplexity, Claude) — разрешаем индексацию
-User-agent: GPTBot
+# AI-поиск разрешён отдельно от обучения моделей
+User-agent: OAI-SearchBot
 Allow: /
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
 
 User-agent: PerplexityBot
 Allow: /
 
 User-agent: ClaudeBot
+Allow: /
+
+User-agent: YandexAdditionalBot
 Allow: /
 
 Sitemap: https://aiprohar.ru/sitemap.xml
